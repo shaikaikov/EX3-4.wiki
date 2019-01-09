@@ -43,7 +43,7 @@ in the end our packman will run on this path.
 class of  the gui with the only last function of the autumatic game:
 we will build the path to the fruit and use the function of rotate that belong to Boaz and while the game do not over or the fruit do not over the game will run throw the pathes.
 
-
+![k](https://github.com/shaikaikov/EX3-4/blob/master/uml/Algorithms.jpg)
 
 
 
