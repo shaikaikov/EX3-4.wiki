@@ -39,11 +39,30 @@ in the end we will cheak the nearest fruit with the algorithem that belong to bo
 after that we will build path that connect the fruit to all of the edges of the boxes that are avalible and to the packman if this posible.
 in the end our packman will run on this path.
 
-
+//part 4:
 class of  the gui with the only last function of the autumatic game:
-we will build the path to the fruit and use the function of rotate that belong to Boaz and while the game do not over or the fruit do not over the game will run throw the pathes.
+we will build the path to the fruit and use the function of rotate that belong to Boaz and while the game do not over or the fruit do not over the game will run throw the pathes.in part 4 we will not add diagrem because its only will be complicated.
 
-![k](https://github.com/shaikaikov/EX3-4/blob/master/uml/Algorithms.jpg)
+
+the diagrems:
+//1
+look only the box of EX4Algo:
+![EX4Algo](https://github.com/shaikaikov/EX3-4/blob/master/uml/Algorithms.jpg)
+
+part one represnt the first function-CalcNode.
+second part represnt the calcedges function.
+the thirth part represnt the function path.
+
+the fruitExit function and modifiedPoint function are only addition and dont need to explain on them.
+
+the isNodeinBox and CakcGeoBox and GetLIne are funtion that we built after the planning, isnodebox cheak point of they are in box.CalcGeoBox return list of boxes.
+and Getline-we mention that a lot on the parts reprents function the divide the line into a lot of points and return this line.
+
+
+
+
+
+
 
 
 
