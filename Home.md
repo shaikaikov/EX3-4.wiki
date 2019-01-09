@@ -4,11 +4,18 @@ before we will start the autumatic game iI will explian what we did untill now.
 we build the manualy game with the code the Boaz sent us and with that we built the packmans ghosts and out player.
 
 the manuly game we used the function of azimuth_elevation_dist and rotatae that belong to Boaz in order that the system of Boaz will work with our player.beside that we used the function of Boaz-map.image2frame(map.world2frame).. in order to convert from coordinate to pixel that located the items.
+
+
+
 //part 1:
 in the automtic game we create EX4Algo.java. we want to build function that will 
 get arraylist of boxes and return arraylist of points of latlonalt(we will build function in this class that return arraylist of boxes that boaz built).
 we will bulild nodes of latlongalt of every retangle and we will cheak if the nodes in one of the retangle in the game.after that we will collect all the nodes
 to new of arraylist of nodes of altlongalt.
+
+
+
+
 
 //part 2:
 in the second part we will create new function of Edges.  
@@ -18,6 +25,8 @@ and we will cheak if part of the lines inside the retangle.
 if that inside the retangle do not build edges.
 in order to do that we planing to build function that  divide the line into parts of points in the line and with the function that beling to Boaz that calles isnodeBox
 we will cheak all the points of the line that if they in the specific of retangle-if they do,do not build edges.and if not build edge.
+
+
 
 //part 3:
 in this part we will use part 1 and 2.
